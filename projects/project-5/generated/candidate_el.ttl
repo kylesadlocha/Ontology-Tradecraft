@@ -1,0 +1,94 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.commoncoreontologies.org/ont00000002> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00001350> .
+
+<https://www.commoncoreontologies.org/ont00000022> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00001240> .
+
+<https://www.commoncoreontologies.org/ont00000050> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000690> .
+
+<https://www.commoncoreontologies.org/ont00000056> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000096> .
+
+<https://www.commoncoreontologies.org/ont00000075> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000136> .
+
+<https://www.commoncoreontologies.org/ont00000101> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000897> .
+
+<https://www.commoncoreontologies.org/ont00000199> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000136> .
+
+<https://www.commoncoreontologies.org/ont00000219> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000136> .
+
+<https://www.commoncoreontologies.org/ont00000280> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000552> .
+
+<https://www.commoncoreontologies.org/ont00000303> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000346> .
+
+<https://www.commoncoreontologies.org/ont00000325> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000269> .
+
+<https://www.commoncoreontologies.org/ont00000334> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000346> .
+
+<https://www.commoncoreontologies.org/ont00000337> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00001185> .
+
+<https://www.commoncoreontologies.org/ont00000355> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000136> .
+
+<https://www.commoncoreontologies.org/ont00000411> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00001368> .
+
+<https://www.commoncoreontologies.org/ont00000451> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000448> .
+
+<https://www.commoncoreontologies.org/ont00000522> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000394> .
+
+<https://www.commoncoreontologies.org/ont00000547> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000136> .
+
+<https://www.commoncoreontologies.org/ont00000679> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000466> .
+
+<https://www.commoncoreontologies.org/ont00000688> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00001083> .
+
+<https://www.commoncoreontologies.org/ont00000689> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000098> .
+
+<https://www.commoncoreontologies.org/ont00000716> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000790> .
+
+<https://www.commoncoreontologies.org/ont00000730> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00001157> .
+
+<https://www.commoncoreontologies.org/ont00000775> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000288> .
+
+<https://www.commoncoreontologies.org/ont00000785> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000269> .
+
+<https://www.commoncoreontologies.org/ont00000792> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000136> .
+
+<https://www.commoncoreontologies.org/ont00000799> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000893> .
+
+<https://www.commoncoreontologies.org/ont00000811> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000098> .
+
+<https://www.commoncoreontologies.org/ont00000843> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000790> .
+
+<https://www.commoncoreontologies.org/ont00000878> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000147> .
+
+<https://www.commoncoreontologies.org/ont00000886> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000076> .
+
+<https://www.commoncoreontologies.org/ont00000888> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000690> .
+
+<https://www.commoncoreontologies.org/ont00000900> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000422> .
+
+<https://www.commoncoreontologies.org/ont00000903> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000690> .
+
+<https://www.commoncoreontologies.org/ont00000909> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000302> .
+
+<https://www.commoncoreontologies.org/ont00000996> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00001083> .
+
+<https://www.commoncoreontologies.org/ont00000998> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000346> .
+
+<https://www.commoncoreontologies.org/ont00001005> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00001083> .
+
+<https://www.commoncoreontologies.org/ont00001121> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00001083> .
+
+<https://www.commoncoreontologies.org/ont00001169> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000422> .
+
+<https://www.commoncoreontologies.org/ont00001249> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000781> .
+
+<https://www.commoncoreontologies.org/ont00001265> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000346> .
+
+<https://www.commoncoreontologies.org/ont00001271> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000076> .
+
+<https://www.commoncoreontologies.org/ont00001282> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000047> .
+
+<https://www.commoncoreontologies.org/ont00001323> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000206> .
+
+<https://www.commoncoreontologies.org/ont00000269> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000302> .
+

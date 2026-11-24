@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "trials": 80,
+  "original_named_subclass_pairs": 547,
+  "eligible_validation_pairs": 535,
+  "original_named_closure": 1872,
+  "previous_split": {
+    "training_pairs": 438,
+    "validation_pairs": 109,
+    "training_closure": 1641,
+    "held_out_still_reachable_by_named_links": 0,
+    "held_out_with_both_endpoints_in_named_training_links": 0,
+    "closure_retention": 0.8766025641025641
+  },
+  "selected_split": {
+    "training_pairs": 438,
+    "validation_pairs": 109,
+    "training_closure": 850,
+    "held_out_still_reachable_by_named_links": 0,
+    "held_out_with_both_endpoints_in_named_training_links": 109,
+    "closure_retention": 0.45405982905982906
+  }
+}

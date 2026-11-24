@@ -1,0 +1,10 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.commoncoreontologies.org/ont00000002> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00001350> .
+
+<https://www.commoncoreontologies.org/ont00000022> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00001240> .
+
+<https://www.commoncoreontologies.org/ont00000050> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000690> .
+
+<https://www.commoncoreontologies.org/ont00000056> rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000096> .
+

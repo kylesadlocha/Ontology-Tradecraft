@@ -1,0 +1,679 @@
+{
+  "epochs": 2000,
+  "seed": 42,
+  "imports_used_for_training": false,
+  "training_pairs": 438,
+  "training_mean_cos": 0.85044641228027,
+  "training_comparison_mean_cos": 0.0368638899174057,
+  "held_out_pairs": 109,
+  "scored_pairs": 109,
+  "unscored_pairs": [],
+  "mean_cos": -0.009136956775723315,
+  "meets_mean_cos_target": false,
+  "threshold": null,
+  "threshold_scan": [
+    {
+      "threshold": 0.6,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.61,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.62,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.63,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.64,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.65,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.66,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.67,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.68,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.69,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.7,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.71,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.72,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.73,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.74,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.75,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.76,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.77,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.78,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.79,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    },
+    {
+      "threshold": 0.8,
+      "retained_pairs": 0,
+      "retained_mean_cos": null
+    }
+  ],
+  "validation_scores": [
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000020",
+      "super": "https://www.commoncoreontologies.org/ont00000995",
+      "cosine": 0.06903114914894104
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000054",
+      "super": "https://www.commoncoreontologies.org/ont00000431",
+      "cosine": 0.1878872811794281
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000056",
+      "super": "https://www.commoncoreontologies.org/ont00000210",
+      "cosine": 0.121180959045887
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000059",
+      "super": "https://www.commoncoreontologies.org/ont00000825",
+      "cosine": -0.031033379957079887
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000064",
+      "super": "https://www.commoncoreontologies.org/ont00001298",
+      "cosine": -0.2390279769897461
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000066",
+      "super": "https://www.commoncoreontologies.org/ont00001301",
+      "cosine": 0.12515871226787567
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000075",
+      "super": "https://www.commoncoreontologies.org/ont00000304",
+      "cosine": 0.11113832145929337
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000081",
+      "super": "https://www.commoncoreontologies.org/ont00000445",
+      "cosine": 0.05737060680985451
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000090",
+      "super": "https://www.commoncoreontologies.org/ont00000547",
+      "cosine": -0.006111045368015766
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000091",
+      "super": "https://www.commoncoreontologies.org/ont00000457",
+      "cosine": 0.14227604866027832
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000096",
+      "super": "https://www.commoncoreontologies.org/ont00000995",
+      "cosine": -0.1004495620727539
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000116",
+      "super": "https://www.commoncoreontologies.org/ont00000256",
+      "cosine": 0.05035363510251045
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000122",
+      "super": "https://www.commoncoreontologies.org/ont00000170",
+      "cosine": -0.09715227782726288
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000130",
+      "super": "https://www.commoncoreontologies.org/ont00000995",
+      "cosine": 0.14349737763404846
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000132",
+      "super": "https://www.commoncoreontologies.org/ont00000117",
+      "cosine": 0.12840677797794342
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000162",
+      "super": "https://www.commoncoreontologies.org/ont00000795",
+      "cosine": -0.12952211499214172
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000214",
+      "super": "https://www.commoncoreontologies.org/ont00000289",
+      "cosine": -0.3066920042037964
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000230",
+      "super": "https://www.commoncoreontologies.org/ont00000136",
+      "cosine": -0.16863961517810822
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000238",
+      "super": "https://www.commoncoreontologies.org/ont00000995",
+      "cosine": -0.17305439710617065
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000244",
+      "super": "https://www.commoncoreontologies.org/ont00001153",
+      "cosine": 0.048691485077142715
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000256",
+      "super": "https://www.commoncoreontologies.org/ont00000995",
+      "cosine": 0.014530113898217678
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000267",
+      "super": "https://www.commoncoreontologies.org/ont00000791",
+      "cosine": -0.01716023124754429
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000282",
+      "super": "https://www.commoncoreontologies.org/ont00000719",
+      "cosine": -0.1791575700044632
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000288",
+      "super": "https://www.commoncoreontologies.org/ont00000995",
+      "cosine": -0.2024436742067337
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000298",
+      "super": "https://www.commoncoreontologies.org/ont00001173",
+      "cosine": 0.14137178659439087
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000301",
+      "super": "https://www.commoncoreontologies.org/ont00000663",
+      "cosine": 0.11459527909755707
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000303",
+      "super": "https://www.commoncoreontologies.org/ont00001036",
+      "cosine": -0.05490143224596977
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000306",
+      "super": "https://www.commoncoreontologies.org/ont00001370",
+      "cosine": -0.23368127644062042
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000307",
+      "super": "https://www.commoncoreontologies.org/ont00001084",
+      "cosine": -0.15065625309944153
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000310",
+      "super": "https://www.commoncoreontologies.org/ont00000552",
+      "cosine": 0.10064319521188736
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000321",
+      "super": "https://www.commoncoreontologies.org/ont00001301",
+      "cosine": 0.21857063472270966
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000342",
+      "super": "https://www.commoncoreontologies.org/ont00000995",
+      "cosine": -0.07793918251991272
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000343",
+      "super": "https://www.commoncoreontologies.org/ont00000634",
+      "cosine": -0.28758639097213745
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000346",
+      "super": "https://www.commoncoreontologies.org/ont00000995",
+      "cosine": -0.24200944602489471
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000353",
+      "super": "https://www.commoncoreontologies.org/ont00000323",
+      "cosine": -0.028749996796250343
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000376",
+      "super": "https://www.commoncoreontologies.org/ont00000457",
+      "cosine": 0.12218187004327774
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000394",
+      "super": "https://www.commoncoreontologies.org/ont00000746",
+      "cosine": -0.05362783372402191
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000428",
+      "super": "https://www.commoncoreontologies.org/ont00001326",
+      "cosine": 0.1357899159193039
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000436",
+      "super": "https://www.commoncoreontologies.org/ont00000304",
+      "cosine": -0.23382650315761566
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000452",
+      "super": "https://www.commoncoreontologies.org/ont00000323",
+      "cosine": 0.050227757543325424
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000454",
+      "super": "https://www.commoncoreontologies.org/ont00000742",
+      "cosine": -0.1765589416027069
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000457",
+      "super": "https://www.commoncoreontologies.org/ont00001084",
+      "cosine": -0.28837335109710693
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000471",
+      "super": "https://www.commoncoreontologies.org/ont00001046",
+      "cosine": -0.08549552410840988
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000477",
+      "super": "https://www.commoncoreontologies.org/ont00001049",
+      "cosine": 0.1029537096619606
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000481",
+      "super": "https://www.commoncoreontologies.org/ont00001301",
+      "cosine": 0.04970609396696091
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000482",
+      "super": "https://www.commoncoreontologies.org/ont00000289",
+      "cosine": 0.023034339770674706
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000493",
+      "super": "https://www.commoncoreontologies.org/ont00000799",
+      "cosine": -0.25195392966270447
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000516",
+      "super": "https://www.commoncoreontologies.org/ont00000288",
+      "cosine": 0.15296591818332672
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000522",
+      "super": "https://www.commoncoreontologies.org/ont00000294",
+      "cosine": 0.24843649566173553
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000549",
+      "super": "https://www.commoncoreontologies.org/ont00000254",
+      "cosine": -0.02973579801619053
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000629",
+      "super": "https://www.commoncoreontologies.org/ont00000323",
+      "cosine": -0.018271073698997498
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000635",
+      "super": "https://www.commoncoreontologies.org/ont00000323",
+      "cosine": 0.2317240685224533
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000640",
+      "super": "https://www.commoncoreontologies.org/ont00001002",
+      "cosine": -0.2676173448562622
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000652",
+      "super": "https://www.commoncoreontologies.org/ont00000995",
+      "cosine": -0.198652982711792
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000658",
+      "super": "https://www.commoncoreontologies.org/ont00001051",
+      "cosine": -0.0814075693488121
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000661",
+      "super": "https://www.commoncoreontologies.org/ont00001301",
+      "cosine": 0.09352706372737885
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000665",
+      "super": "https://www.commoncoreontologies.org/ont00000323",
+      "cosine": 0.1962103247642517
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000693",
+      "super": "https://www.commoncoreontologies.org/ont00000575",
+      "cosine": 0.010414608754217625
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000734",
+      "super": "https://www.commoncoreontologies.org/ont00002066",
+      "cosine": 0.06177015230059624
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000736",
+      "super": "https://www.commoncoreontologies.org/ont00000995",
+      "cosine": -0.04505843296647072
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000756",
+      "super": "https://www.commoncoreontologies.org/ont00000798",
+      "cosine": -0.13278017938137054
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000758",
+      "super": "http://purl.obolibrary.org/obo/BFO_0000023",
+      "cosine": 0.022287065163254738
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000764",
+      "super": "https://www.commoncoreontologies.org/ont00000504",
+      "cosine": 0.140548974275589
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000767",
+      "super": "https://www.commoncoreontologies.org/ont00000995",
+      "cosine": -0.13939636945724487
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000792",
+      "super": "https://www.commoncoreontologies.org/ont00001009",
+      "cosine": 0.1734331101179123
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000823",
+      "super": "https://www.commoncoreontologies.org/ont00001148",
+      "cosine": 0.13367339968681335
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000828",
+      "super": "https://www.commoncoreontologies.org/ont00001123",
+      "cosine": -0.000967918080277741
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000843",
+      "super": "https://www.commoncoreontologies.org/ont00001049",
+      "cosine": 0.029006052762269974
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000857",
+      "super": "https://www.commoncoreontologies.org/ont00000903",
+      "cosine": 0.05449417605996132
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000869",
+      "super": "https://www.commoncoreontologies.org/ont00000199",
+      "cosine": 0.06773408502340317
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000874",
+      "super": "https://www.commoncoreontologies.org/ont00000798",
+      "cosine": -0.27942192554473877
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000886",
+      "super": "https://www.commoncoreontologies.org/ont00000422",
+      "cosine": -0.14403396844863892
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000906",
+      "super": "https://www.commoncoreontologies.org/ont00000690",
+      "cosine": -0.03315579518675804
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000928",
+      "super": "https://www.commoncoreontologies.org/ont00000796",
+      "cosine": 0.26979464292526245
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000938",
+      "super": "https://www.commoncoreontologies.org/ont00001301",
+      "cosine": -0.037812236696481705
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000942",
+      "super": "https://www.commoncoreontologies.org/ont00000204",
+      "cosine": -0.0723780170083046
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000944",
+      "super": "https://www.commoncoreontologies.org/ont00000601",
+      "cosine": 0.19894148409366608
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000962",
+      "super": "https://www.commoncoreontologies.org/ont00000593",
+      "cosine": 0.15197670459747314
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00000963",
+      "super": "https://www.commoncoreontologies.org/ont00000256",
+      "cosine": 0.07555847615003586
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001005",
+      "super": "https://www.commoncoreontologies.org/ont00000294",
+      "cosine": 0.018852513283491135
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001038",
+      "super": "https://www.commoncoreontologies.org/ont00001105",
+      "cosine": -0.01456278283149004
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001044",
+      "super": "https://www.commoncoreontologies.org/ont00000323",
+      "cosine": 0.28366631269454956
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001046",
+      "super": "https://www.commoncoreontologies.org/ont00001002",
+      "cosine": -0.25605958700180054
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001050",
+      "super": "https://www.commoncoreontologies.org/ont00000716",
+      "cosine": 0.08749310672283173
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001092",
+      "super": "https://www.commoncoreontologies.org/ont00000098",
+      "cosine": 0.08165629953145981
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001104",
+      "super": "https://www.commoncoreontologies.org/ont00000088",
+      "cosine": 0.04535055160522461
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001121",
+      "super": "https://www.commoncoreontologies.org/ont00000294",
+      "cosine": -0.3157404065132141
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001129",
+      "super": "https://www.commoncoreontologies.org/ont00000113",
+      "cosine": -0.12873589992523193
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001135",
+      "super": "https://www.commoncoreontologies.org/ont00000838",
+      "cosine": 0.008669215254485607
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001139",
+      "super": "https://www.commoncoreontologies.org/ont00000713",
+      "cosine": -0.19842958450317383
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001140",
+      "super": "https://www.commoncoreontologies.org/ont00000995",
+      "cosine": 0.118019238114357
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001141",
+      "super": "http://purl.obolibrary.org/obo/BFO_0000023",
+      "cosine": -0.06742639094591141
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001151",
+      "super": "https://www.commoncoreontologies.org/ont00000893",
+      "cosine": -0.046354085206985474
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001157",
+      "super": "https://www.commoncoreontologies.org/ont00000288",
+      "cosine": 0.07082916796207428
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001160",
+      "super": "https://www.commoncoreontologies.org/ont00000791",
+      "cosine": -0.12703128159046173
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001185",
+      "super": "https://www.commoncoreontologies.org/ont00000713",
+      "cosine": -0.04092804342508316
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001198",
+      "super": "https://www.commoncoreontologies.org/ont00000796",
+      "cosine": 0.07329721748828888
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001201",
+      "super": "https://www.commoncoreontologies.org/ont00001326",
+      "cosine": 0.1490161269903183
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001207",
+      "super": "https://www.commoncoreontologies.org/ont00000136",
+      "cosine": -0.11989494413137436
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001216",
+      "super": "https://www.commoncoreontologies.org/ont00000136",
+      "cosine": -0.07959257811307907
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001233",
+      "super": "https://www.commoncoreontologies.org/ont00001153",
+      "cosine": 0.28961020708084106
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001265",
+      "super": "https://www.commoncoreontologies.org/ont00001036",
+      "cosine": -0.2609454393386841
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001278",
+      "super": "https://www.commoncoreontologies.org/ont00000537",
+      "cosine": 0.07483260333538055
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001282",
+      "super": "https://www.commoncoreontologies.org/ont00000598",
+      "cosine": 0.18265777826309204
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001306",
+      "super": "https://www.commoncoreontologies.org/ont00000323",
+      "cosine": 0.08029884845018387
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001326",
+      "super": "https://www.commoncoreontologies.org/ont00000254",
+      "cosine": -0.2172991931438446
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001361",
+      "super": "https://www.commoncoreontologies.org/ont00000323",
+      "cosine": 0.010435421019792557
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00001381",
+      "super": "https://www.commoncoreontologies.org/ont00000995",
+      "cosine": -0.05291086807847023
+    },
+    {
+      "sub": "https://www.commoncoreontologies.org/ont00002066",
+      "super": "https://www.commoncoreontologies.org/ont00000552",
+      "cosine": 0.08069785684347153
+    }
+  ],
+  "model": "ELEmbeddings with cosine fine-tuning",
+  "stock_mean_cos": 0.01786298925108319,
+  "stock_training_mean_cos": 0.8805167190560467,
+  "alignment": {
+    "epochs": 600,
+    "learning_rate": 0.003,
+    "positive_target": 0.85,
+    "comparison_target": 0.25,
+    "native_weight": 0.25,
+    "anchor_weight": 0.1
+  }
+}

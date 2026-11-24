@@ -1,0 +1,473 @@
+{
+  "threshold_status": "provisional",
+  "threshold": 0.6,
+  "cosine_weight": 0.7,
+  "llm_weight": 0.3,
+  "llm_model": "gpt-6.1-terra",
+  "candidate_count": 46,
+  "llm_scored_count": 17,
+  "accepted_count": 16,
+  "llm_contribution_rate": 0.125,
+  "results": [
+    {
+      "id": 1,
+      "sub": "https://www.commoncoreontologies.org/ont00000002",
+      "super": "https://www.commoncoreontologies.org/ont00001350",
+      "cosine": 0.0853815035715437,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 2,
+      "sub": "https://www.commoncoreontologies.org/ont00000022",
+      "super": "https://www.commoncoreontologies.org/ont00001240",
+      "cosine": 0.0012405795389767616,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 3,
+      "sub": "https://www.commoncoreontologies.org/ont00000050",
+      "super": "https://www.commoncoreontologies.org/ont00000690",
+      "cosine": 0.1193460207549577,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 4,
+      "sub": "https://www.commoncoreontologies.org/ont00000056",
+      "super": "https://www.commoncoreontologies.org/ont00000096",
+      "cosine": 0.46271360120212063,
+      "llm_plausibility": 0.91,
+      "hybrid_score": 0.5968995208414845,
+      "accepted": false,
+      "status": "scored"
+    },
+    {
+      "id": 5,
+      "sub": "https://www.commoncoreontologies.org/ont00000075",
+      "super": "https://www.commoncoreontologies.org/ont00000136",
+      "cosine": 0.2589776719521291,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 6,
+      "sub": "https://www.commoncoreontologies.org/ont00000101",
+      "super": "https://www.commoncoreontologies.org/ont00000897",
+      "cosine": -0.04627380386157778,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 7,
+      "sub": "https://www.commoncoreontologies.org/ont00000199",
+      "super": "https://www.commoncoreontologies.org/ont00000136",
+      "cosine": 0.28136081300552696,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 8,
+      "sub": "https://www.commoncoreontologies.org/ont00000219",
+      "super": "https://www.commoncoreontologies.org/ont00000136",
+      "cosine": 0.17892349556458736,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 9,
+      "sub": "https://www.commoncoreontologies.org/ont00000269",
+      "super": "https://www.commoncoreontologies.org/ont00000302",
+      "cosine": -0.1198482745925768,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 10,
+      "sub": "https://www.commoncoreontologies.org/ont00000280",
+      "super": "https://www.commoncoreontologies.org/ont00000552",
+      "cosine": 0.30465885000045456,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 11,
+      "sub": "https://www.commoncoreontologies.org/ont00000303",
+      "super": "https://www.commoncoreontologies.org/ont00000346",
+      "cosine": 0.05086842149265285,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 12,
+      "sub": "https://www.commoncoreontologies.org/ont00000325",
+      "super": "https://www.commoncoreontologies.org/ont00000269",
+      "cosine": 0.07257732711692408,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 13,
+      "sub": "https://www.commoncoreontologies.org/ont00000334",
+      "super": "https://www.commoncoreontologies.org/ont00000346",
+      "cosine": 0.02487699834928029,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 14,
+      "sub": "https://www.commoncoreontologies.org/ont00000337",
+      "super": "https://www.commoncoreontologies.org/ont00001185",
+      "cosine": 0.10278939540588426,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 15,
+      "sub": "https://www.commoncoreontologies.org/ont00000355",
+      "super": "https://www.commoncoreontologies.org/ont00000136",
+      "cosine": 0.15517812555190802,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 16,
+      "sub": "https://www.commoncoreontologies.org/ont00000411",
+      "super": "https://www.commoncoreontologies.org/ont00001368",
+      "cosine": -0.04024202189135953,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 17,
+      "sub": "https://www.commoncoreontologies.org/ont00000451",
+      "super": "https://www.commoncoreontologies.org/ont00000448",
+      "cosine": 0.5637440066637684,
+      "llm_plausibility": 0.95,
+      "hybrid_score": 0.6796208046646379,
+      "accepted": true,
+      "status": "scored"
+    },
+    {
+      "id": 18,
+      "sub": "https://www.commoncoreontologies.org/ont00000522",
+      "super": "https://www.commoncoreontologies.org/ont00000394",
+      "cosine": 0.06098737023157998,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 19,
+      "sub": "https://www.commoncoreontologies.org/ont00000547",
+      "super": "https://www.commoncoreontologies.org/ont00000136",
+      "cosine": 0.15031200662394864,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 20,
+      "sub": "https://www.commoncoreontologies.org/ont00000679",
+      "super": "https://www.commoncoreontologies.org/ont00000466",
+      "cosine": 0.9300064875259734,
+      "llm_plausibility": 0.99,
+      "hybrid_score": 0.9480045412681812,
+      "accepted": true,
+      "status": "scored"
+    },
+    {
+      "id": 21,
+      "sub": "https://www.commoncoreontologies.org/ont00000688",
+      "super": "https://www.commoncoreontologies.org/ont00001083",
+      "cosine": 0.9381808489500894,
+      "llm_plausibility": 0.97,
+      "hybrid_score": 0.9477265942650626,
+      "accepted": true,
+      "status": "scored"
+    },
+    {
+      "id": 22,
+      "sub": "https://www.commoncoreontologies.org/ont00000689",
+      "super": "https://www.commoncoreontologies.org/ont00000098",
+      "cosine": 0.0199845628425141,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 23,
+      "sub": "https://www.commoncoreontologies.org/ont00000716",
+      "super": "https://www.commoncoreontologies.org/ont00000790",
+      "cosine": 0.9731708853541928,
+      "llm_plausibility": 0.99,
+      "hybrid_score": 0.9782196197479349,
+      "accepted": true,
+      "status": "scored"
+    },
+    {
+      "id": 24,
+      "sub": "https://www.commoncoreontologies.org/ont00000730",
+      "super": "https://www.commoncoreontologies.org/ont00001157",
+      "cosine": 0.16090234054346023,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 25,
+      "sub": "https://www.commoncoreontologies.org/ont00000775",
+      "super": "https://www.commoncoreontologies.org/ont00000288",
+      "cosine": 0.2139236032768824,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 26,
+      "sub": "https://www.commoncoreontologies.org/ont00000785",
+      "super": "https://www.commoncoreontologies.org/ont00000269",
+      "cosine": 0.08894590655296841,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 27,
+      "sub": "https://www.commoncoreontologies.org/ont00000792",
+      "super": "https://www.commoncoreontologies.org/ont00000136",
+      "cosine": 0.16730018722882473,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 28,
+      "sub": "https://www.commoncoreontologies.org/ont00000799",
+      "super": "https://www.commoncoreontologies.org/ont00000893",
+      "cosine": -0.05290941976772556,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 29,
+      "sub": "https://www.commoncoreontologies.org/ont00000811",
+      "super": "https://www.commoncoreontologies.org/ont00000098",
+      "cosine": -0.027912098093557637,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 30,
+      "sub": "https://www.commoncoreontologies.org/ont00000843",
+      "super": "https://www.commoncoreontologies.org/ont00000790",
+      "cosine": 0.9709651044197839,
+      "llm_plausibility": 0.96,
+      "hybrid_score": 0.9676755730938487,
+      "accepted": true,
+      "status": "scored"
+    },
+    {
+      "id": 31,
+      "sub": "https://www.commoncoreontologies.org/ont00000878",
+      "super": "https://www.commoncoreontologies.org/ont00000147",
+      "cosine": 0.9119210163325128,
+      "llm_plausibility": 0.99,
+      "hybrid_score": 0.9353447114327589,
+      "accepted": true,
+      "status": "scored"
+    },
+    {
+      "id": 32,
+      "sub": "https://www.commoncoreontologies.org/ont00000886",
+      "super": "https://www.commoncoreontologies.org/ont00000076",
+      "cosine": 0.5317087151672609,
+      "llm_plausibility": 0.94,
+      "hybrid_score": 0.6541961006170827,
+      "accepted": true,
+      "status": "scored"
+    },
+    {
+      "id": 33,
+      "sub": "https://www.commoncoreontologies.org/ont00000888",
+      "super": "https://www.commoncoreontologies.org/ont00000690",
+      "cosine": 0.1265044999462503,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 34,
+      "sub": "https://www.commoncoreontologies.org/ont00000900",
+      "super": "https://www.commoncoreontologies.org/ont00000422",
+      "cosine": 0.708125759206563,
+      "llm_plausibility": 0.94,
+      "hybrid_score": 0.777688031444594,
+      "accepted": true,
+      "status": "scored"
+    },
+    {
+      "id": 35,
+      "sub": "https://www.commoncoreontologies.org/ont00000903",
+      "super": "https://www.commoncoreontologies.org/ont00000690",
+      "cosine": 0.15325091606316657,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 36,
+      "sub": "https://www.commoncoreontologies.org/ont00000909",
+      "super": "https://www.commoncoreontologies.org/ont00000302",
+      "cosine": 0.95779556590553,
+      "llm_plausibility": 0.99,
+      "hybrid_score": 0.967456896133871,
+      "accepted": true,
+      "status": "scored"
+    },
+    {
+      "id": 37,
+      "sub": "https://www.commoncoreontologies.org/ont00000996",
+      "super": "https://www.commoncoreontologies.org/ont00001083",
+      "cosine": 0.947406910014639,
+      "llm_plausibility": 0.99,
+      "hybrid_score": 0.9601848370102473,
+      "accepted": true,
+      "status": "scored"
+    },
+    {
+      "id": 38,
+      "sub": "https://www.commoncoreontologies.org/ont00000998",
+      "super": "https://www.commoncoreontologies.org/ont00000346",
+      "cosine": 0.10848580015832562,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 39,
+      "sub": "https://www.commoncoreontologies.org/ont00001005",
+      "super": "https://www.commoncoreontologies.org/ont00001083",
+      "cosine": 0.945004401115089,
+      "llm_plausibility": 0.97,
+      "hybrid_score": 0.9525030807805623,
+      "accepted": true,
+      "status": "scored"
+    },
+    {
+      "id": 40,
+      "sub": "https://www.commoncoreontologies.org/ont00001121",
+      "super": "https://www.commoncoreontologies.org/ont00001083",
+      "cosine": 0.9370541606933999,
+      "llm_plausibility": 0.99,
+      "hybrid_score": 0.9529379124853798,
+      "accepted": true,
+      "status": "scored"
+    },
+    {
+      "id": 41,
+      "sub": "https://www.commoncoreontologies.org/ont00001169",
+      "super": "https://www.commoncoreontologies.org/ont00000422",
+      "cosine": 0.7077950889234121,
+      "llm_plausibility": 0.94,
+      "hybrid_score": 0.7774565622463885,
+      "accepted": true,
+      "status": "scored"
+    },
+    {
+      "id": 42,
+      "sub": "https://www.commoncoreontologies.org/ont00001249",
+      "super": "https://www.commoncoreontologies.org/ont00000781",
+      "cosine": -0.10910492760421175,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 43,
+      "sub": "https://www.commoncoreontologies.org/ont00001265",
+      "super": "https://www.commoncoreontologies.org/ont00000346",
+      "cosine": 0.008897762966687258,
+      "llm_plausibility": null,
+      "hybrid_score": null,
+      "accepted": false,
+      "status": "below_cutoff_even_with_perfect_llm_score"
+    },
+    {
+      "id": 44,
+      "sub": "https://www.commoncoreontologies.org/ont00001271",
+      "super": "https://www.commoncoreontologies.org/ont00000076",
+      "cosine": 0.6786059988676549,
+      "llm_plausibility": 0.98,
+      "hybrid_score": 0.7690241992073584,
+      "accepted": true,
+      "status": "scored"
+    },
+    {
+      "id": 45,
+      "sub": "https://www.commoncoreontologies.org/ont00001282",
+      "super": "https://www.commoncoreontologies.org/ont00000047",
+      "cosine": 0.9136952356613068,
+      "llm_plausibility": 0.98,
+      "hybrid_score": 0.9335866649629148,
+      "accepted": true,
+      "status": "scored"
+    },
+    {
+      "id": 46,
+      "sub": "https://www.commoncoreontologies.org/ont00001323",
+      "super": "https://www.commoncoreontologies.org/ont00000206",
+      "cosine": 0.9714637292823425,
+      "llm_plausibility": 0.99,
+      "hybrid_score": 0.9770246104976397,
+      "accepted": true,
+      "status": "scored"
+    }
+  ]
+}

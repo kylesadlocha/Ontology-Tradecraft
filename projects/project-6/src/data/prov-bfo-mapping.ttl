@@ -1,0 +1,26 @@
+@prefix bridge: <https://example.org/ontology-tradecraft/project6/mapping#> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+prov:Person rdfs:subClassOf obo:BFO_0000040 .
+
+bridge:ontology a owl:Ontology ;
+    rdfs:comment "Step 4 draft semantic alignment. Load alongside the unchanged BFO and PROV-O inputs for OWL validation." .
+
+bridge:ConcreteMaterialActivity a owl:Class ;
+    rdfs:comment "Independently documented concrete, temporally extended activity with a material participant. Assert only with evidence that the identifier denotes the activity, rather than its record." .
+
+bridge:RepeatableDirectiveContent a owl:Class ;
+    rdfs:comment "Directive content that is expressed on at least one bearer and can be shared by more than one copy. The identifier denotes the content, not a particular carrier or an execution." .
+
+[] a owl:Class ;
+    rdfs:subClassOf obo:BFO_0000031 ;
+    owl:intersectionOf ( prov:Plan bridge:RepeatableDirectiveContent ) .
+
+[] a owl:Class ;
+    rdfs:subClassOf obo:BFO_0000015 ;
+    owl:intersectionOf ( prov:Activity bridge:ConcreteMaterialActivity ) .
+

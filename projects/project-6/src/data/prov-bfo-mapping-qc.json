@@ -1,0 +1,34 @@
+{
+  "result": "PASS",
+  "mappings": 10,
+  "bridge_sha256": "b1248676191223459e524c26c3773ac1b66b6bf042aaf1bcf257d2d16458eb07",
+  "clean": {
+    "shacl_conforms": true,
+    "shacl_violation_paths": [],
+    "sparql_findings": []
+  },
+  "missing_target_record_control": {
+    "shacl_conforms": false,
+    "shacl_violation_paths": [
+      "https://example.org/ontology-tradecraft/project6/qc#target"
+    ],
+    "sparql_findings": [
+      {
+        "code": "missing_reviewed_pair",
+        "source": "http://www.w3.org/ns/prov#Person",
+        "value": "http://purl.obolibrary.org/obo/BFO_0000040"
+      }
+    ]
+  },
+  "start_guard_removed_control": {
+    "shacl_conforms": true,
+    "shacl_violation_paths": [],
+    "sparql_findings": [
+      {
+        "code": "missing_required_guard",
+        "source": "http://www.w3.org/ns/prov#Start",
+        "value": "https://example.org/ontology-tradecraft/project6/mapping#DocumentedProcessBoundary"
+      }
+    ]
+  }
+}

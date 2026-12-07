@@ -1,0 +1,10 @@
+Project 6: PROV-O class alternatives
+
+Take all 30 named, non-deprecated PROV-O classes in src/data/prov-class.xlsx. For each one, recommend every defensible, most-specific BFO 2020 class it could be a subclass of, including alternatives that apply only under explicit conditions. Use src/prov-o.owl and src/bfo-core.ttl as the sources for definitions, labels, IRIs, and axioms. Do not invent classes or rely on labels alone.
+
+For each PROV-O class, return its label and IRI, then each candidate BFO label and IRI, the evidence for the proposal, and the condition under which it applies. Distinguish a direct subclass proposal from a guarded proposal, a related but different referent, and no defensible mapping. Do not repeat more general BFO ancestors as additional alternatives when they follow from a more specific target.
+
+Where multiple targets are plausible for the same source class, identify which are pairwise disjoint in the supplied BFO file and cite the disjointness axiom or superclass path supporting that. Distinguish mutual exclusion from exhaustiveness. Write a candidate union in the form "PROV class SubClassOf (BFO class A or BFO class B)" only if there is evidence that the listed alternatives jointly cover all in-scope instances. Otherwise, leave the alternatives as separate conditional proposals. Do not conflate an occurrence, its timestamp, a record describing it, or the material carrier of that record.
+
+Return one row per PROV-O class, even when no mapping is justified. Check that the output covers all 30 source IRIs exactly once. This is a proposal list for review, not an approved OWL bridge. Do not edit either source ontology or prov-bfo-mapping.ttl.
+

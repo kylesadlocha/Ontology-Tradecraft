@@ -1,0 +1,9 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix qc: <https://example.org/ontology-tradecraft/project6/qc#> .
+
+qc:MappingShape a sh:NodeShape ;
+  sh:targetClass qc:Mapping ;
+  sh:property [ sh:path qc:source ; sh:nodeKind sh:IRI ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path qc:target ; sh:nodeKind sh:IRI ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path qc:guard ; sh:nodeKind sh:IRI ; sh:maxCount 1 ] .
+

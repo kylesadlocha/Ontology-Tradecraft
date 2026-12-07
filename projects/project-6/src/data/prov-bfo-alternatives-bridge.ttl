@@ -1,0 +1,513 @@
+@prefix alt: <https://example.org/ontology-tradecraft/project6/alternatives-bridge#> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+alt:ontology a owl:Ontology ;
+    rdfs:label "Experimental PROV-O to BFO alternatives bridge" ;
+    rdfs:comment "Experimental encoding of the 30 workbook rows. A union asserts exhaustiveness for the source class; the workbook does not establish it. The annotations record caveats but do not restrict these axioms. Keep separate from the reviewed bridge. No OWL reasoner validation has been performed." .
+
+prov:Activity rdfs:subClassOf obo:BFO_0000015 .
+
+prov:ActivityInfluence rdfs:subClassOf _:N91a80ab646d64abbb3c05d0eefcee8ad .
+
+prov:Agent rdfs:subClassOf _:Nd772f9ae78654a4f8052b181ce2c6ae9 .
+
+prov:AgentInfluence rdfs:subClassOf _:N1c8c1cde4a4c44eaaa1cc311e188c1e2 .
+
+prov:Association rdfs:subClassOf _:N00b122b901c14f578cc0ec178676ca9b .
+
+prov:Attribution rdfs:subClassOf _:N7a45265d08e6446ba4f396d79a79ae7e .
+
+prov:Bundle rdfs:subClassOf _:Ndb2aa47a2dae4ff3bb9a97cd6856a71c .
+
+prov:Collection rdfs:subClassOf _:Na8f7c4bbb96b4b6683912f242c4cc333 .
+
+prov:Communication rdfs:subClassOf _:N56426f91b8af4bc291e4eaf21c999daf .
+
+prov:Delegation rdfs:subClassOf _:N86bc3db6cbbd465f9682a476cc613207 .
+
+prov:Derivation rdfs:subClassOf _:N6fa89914a7fe450d8cbd8278a6f9a157 .
+
+prov:EmptyCollection rdfs:subClassOf obo:BFO_0000031 .
+
+prov:End rdfs:subClassOf _:N90ea11e2a942489f8c640fd139a48204 .
+
+prov:Entity rdfs:subClassOf _:Nb84fa87e09464b94af708e09c8e72b21 .
+
+prov:EntityInfluence rdfs:subClassOf _:N1b3472c93d8449dfa12dc2c723d78668 .
+
+prov:Generation rdfs:subClassOf _:N7ccc0a78828b43a9810292a743c94c3f .
+
+prov:Influence rdfs:subClassOf _:Nbec7d35509884269851f239eec0d5367 .
+
+prov:InstantaneousEvent rdfs:subClassOf _:N8fb0a6c40ac7418281494b88b7942a70 .
+
+prov:Invalidation rdfs:subClassOf _:Nd94a84f003054ca187f1fa818dd16357 .
+
+prov:Location rdfs:subClassOf _:Nf34f322f689f4c2491a6848892a9641c .
+
+prov:Organization rdfs:subClassOf _:Ne7be977f2b324bb1baeac8e1d3c4c4f3 .
+
+prov:Person rdfs:subClassOf obo:BFO_0000040 .
+
+prov:Plan rdfs:subClassOf _:N9deacafc6f4147798ba40d4ca2e5f435 .
+
+prov:PrimarySource rdfs:subClassOf _:N521f497e97db414194f2d5349d9be799 .
+
+prov:Quotation rdfs:subClassOf _:N7af50b8d4f0f49e39855bd5ffc4bfdc1 .
+
+prov:Revision rdfs:subClassOf _:N61613aae852f4574a47de0db4578137b .
+
+prov:Role rdfs:subClassOf _:N9bd599b496de487cb53fc7a95e5528a1 .
+
+prov:SoftwareAgent rdfs:subClassOf _:Nfbd1c6a47c9a4cfaa2a11d363504c3a0 .
+
+prov:Start rdfs:subClassOf _:Nfbc43e87774d4564bd2c556c57d58ebf .
+
+prov:Usage rdfs:subClassOf _:N6f524a9e95a44d219e43c6b68a86deeb .
+
+[] a owl:Axiom ;
+    rdfs:comment """process: Actual act of copying or quoting
+generically dependent continuant: Repeatable quotation-relationship statement
+Review note: The quoted passage is the content produced, not the derivation node itself.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Quotation ;
+    owl:annotatedTarget _:N7af50b8d4f0f49e39855bd5ffc4bfdc1 .
+
+[] a owl:Axiom ;
+    rdfs:comment """process: Actual act of crediting an agent
+generically dependent continuant: Repeatable attribution statement
+Review note: An attribution relation need not refer to a distinct, known crediting act.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Attribution ;
+    owl:annotatedTarget _:N7a45265d08e6446ba4f396d79a79ae7e .
+
+[] a owl:Axiom ;
+    rdfs:comment """process boundary: Actual onset of using an entity, as a boundary of an identified process
+generically dependent continuant: Repeatable usage statement, modeled separately
+Review note: The full period of use and the instrument being used are not the onset.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Usage ;
+    owl:annotatedTarget _:N6f524a9e95a44d219e43c6b68a86deeb .
+
+[] a owl:Axiom ;
+    rdfs:comment """process: Actual act of assigning responsibility
+generically dependent continuant: Repeatable activity-association statement
+role: Role borne by the agent, modeled as a separate node
+Review note: The assignment, the statement, and the role are not identical.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Association ;
+    owl:annotatedTarget _:N00b122b901c14f578cc0ec178676ca9b .
+
+[] a owl:Axiom ;
+    rdfs:comment """process: Actual act of delegating authority
+generically dependent continuant: Repeatable delegation statement
+role: Resulting role of the delegate, if modeled separately
+Review note: An act, its record, and the role resulting from it are three different entities.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Delegation ;
+    owl:annotatedTarget _:N86bc3db6cbbd465f9682a476cc613207 .
+
+[] a owl:Axiom ;
+    rdfs:comment """generically dependent continuant: Named repeatable content of a provenance bundle
+material entity: Physical document carrying the bundle, if explicitly modeled as the bearer
+Review note: Keep the content and carrier distinct; the bearer is not the same bundle under the information-content reading.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Bundle ;
+    owl:annotatedTarget _:Ndb2aa47a2dae4ff3bb9a97cd6856a71c .
+
+[] a owl:Axiom ;
+    rdfs:comment """disposition: Real causal disposition of a bearer, if intended
+process: Actual realization or influencing process
+process boundary: Actual event boundary
+generically dependent continuant: Repeatable statement of influence
+Review note: A capacity, its manifestation, an event boundary, and a statement should not be identified.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Influence ;
+    owl:annotatedTarget _:Nbec7d35509884269851f239eec0d5367 .
+
+[] a owl:Axiom ;
+    rdfs:comment """process boundary: Actual end boundary of an identified process
+generically dependent continuant: Repeatable record of that boundary, modeled separately
+Review note: Distinguish the boundary from its record, timestamp, and triggering entity.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:End ;
+    owl:annotatedTarget _:N90ea11e2a942489f8c640fd139a48204 .
+
+[] a owl:Axiom ;
+    rdfs:comment """material entity: Concrete physical thing
+generically dependent continuant: Repeatable informational content
+occurrent: Actual occurrence represented as an entity in the provenance model
+Review note: The source includes imaginary referents. These cases are illustrative, not an exhaustive BFO union.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Entity ;
+    owl:annotatedTarget _:Nb84fa87e09464b94af708e09c8e72b21 .
+
+[] a owl:Axiom ;
+    rdfs:comment """process boundary: Actual onset boundary of destruction, expiry, or cessation
+generically dependent continuant: Repeatable record of that onset, modeled separately
+Review note: The affected entity and the later cessation process are not the boundary.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Invalidation ;
+    owl:annotatedTarget _:Nd94a84f003054ca187f1fa818dd16357 .
+
+[] a owl:Axiom ;
+    rdfs:comment """process: Actual derivation or transformation
+process boundary: Actual event boundary involving the entity
+generically dependent continuant: Repeatable qualification record
+Review note: The influence family ranges over different readings; a record is separate from the event.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:EntityInfluence ;
+    owl:annotatedTarget _:N1b3472c93d8449dfa12dc2c723d78668 .
+
+[] a owl:Axiom ;
+    rdfs:comment """object aggregate: Actual group of objects forming a material unit
+generically dependent continuant: Repeatable informational collection or membership specification
+Review note: A list of members is not necessarily a material whole. No exhaustive union.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Collection ;
+    owl:annotatedTarget _:Na8f7c4bbb96b4b6683912f242c4cc333 .
+
+[] a owl:Axiom ;
+    rdfs:comment """role: Role borne by an independent continuant in context
+generically dependent continuant: Repeatable description or label for that role, modeled separately
+Review note: PROV Role may be used as a description; a bearer and a role are not implied by the label alone.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Role ;
+    owl:annotatedTarget _:N9bd599b496de487cb53fc7a95e5528a1 .
+
+[] a owl:Axiom ;
+    rdfs:comment """process boundary: Actual completion boundary of a production process
+generically dependent continuant: Repeatable record of the generation, modeled separately
+Review note: The whole production process and the output entity are not the boundary.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Generation ;
+    owl:annotatedTarget _:N7ccc0a78828b43a9810292a743c94c3f .
+
+[] a owl:Axiom ;
+    rdfs:comment """process: Concrete exchange or transformation
+process boundary: Actual start or termination boundary
+generically dependent continuant: Repeatable qualification record
+Review note: Mixed family; classify the particular referent, not the entire superclass.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:ActivityInfluence ;
+    owl:annotatedTarget _:N91a80ab646d64abbb3c05d0eefcee8ad .
+
+[] a owl:Axiom ;
+    rdfs:comment """process boundary: Durationless temporal part of an identified process
+temporal instant: Temporal instant used as its coordinate, modeled separately
+generically dependent continuant: Repeatable event record, modeled separately
+Review note: When it occurred and what occurred are different. The coordinate is not the event.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:InstantaneousEvent ;
+    owl:annotatedTarget _:N8fb0a6c40ac7418281494b88b7942a70 .
+
+[] a owl:Axiom ;
+    rdfs:comment """material entity: Actual human person, not an account or persona.
+Review note: Direct mapping in the reviewed draft; no additional alternative is needed for the intended referent.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Person ;
+    owl:annotatedTarget obo:BFO_0000040 .
+
+[] a owl:Axiom ;
+    rdfs:comment """object aggregate: Actual group of persons that forms a unit
+generically dependent continuant: Repeatable charter or registry representation, modeled separately
+Review note: A legal institution is not automatically identical with its current members or its charter.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Organization ;
+    owl:annotatedTarget _:Ne7be977f2b324bb1baeac8e1d3c4c4f3 .
+
+[] a owl:Axiom ;
+    rdfs:comment """process: Actual running execution with material participation
+generically dependent continuant: Repeatable source code or software artifact content, only if a modeling convention selects that different referent
+Review note: PROV-O says running software. For a faithful execution reading do not replace the process with the code.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:SoftwareAgent ;
+    owl:annotatedTarget _:Nfbd1c6a47c9a4cfaa2a11d363504c3a0 .
+
+[] a owl:Axiom ;
+    rdfs:comment """process boundary: Actual initial boundary of an identified process
+generically dependent continuant: Repeatable record of that start, modeled separately
+Review note: A timestamp or a triggering entity is not the process boundary.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Start ;
+    owl:annotatedTarget _:Nfbc43e87774d4564bd2c556c57d58ebf .
+
+[] a owl:Axiom ;
+    rdfs:comment """process: Actual process producing or transforming content
+generically dependent continuant: Repeatable statement that one entity derives from another
+Review note: Dependence alone does not identify an actual process or its duration.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Derivation ;
+    owl:annotatedTarget _:N6fa89914a7fe450d8cbd8278a6f9a157 .
+
+[] a owl:Axiom ;
+    rdfs:comment """process: A concrete activity extended in time with material participation.
+Review note: Retain the existing guarded mapping; an activity's record is not the activity.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Activity ;
+    owl:annotatedTarget obo:BFO_0000015 .
+
+[] a owl:Axiom ;
+    rdfs:comment """process: Actual extended exchange with material participation
+generically dependent continuant: Repeatable statement about that exchange
+Review note: Only the first is the exchange denoted by the event reading.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Communication ;
+    owl:annotatedTarget _:N56426f91b8af4bc291e4eaf21c999daf .
+
+[] a owl:Axiom ;
+    rdfs:comment """process: Actual derivation process from primary material
+generically dependent continuant: Repeatable primary-source relationship statement
+Review note: The qualified PROV class is a derivation, not the primary document or interview recording.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:PrimarySource ;
+    owl:annotatedTarget _:N521f497e97db414194f2d5349d9be799 .
+
+[] a owl:Axiom ;
+    rdfs:comment """site: Concrete site
+spatial region: Abstract spatial region, if the node denotes space itself
+generically dependent continuant: Repeatable address, coordinate string, or logical location descriptor
+Review note: The location and the information identifying it are distinct; spreadsheet cells are not necessarily physical sites.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Location ;
+    owl:annotatedTarget _:Nf34f322f689f4c2491a6848892a9641c .
+
+[] a owl:Axiom ;
+    rdfs:comment """generically dependent continuant: Repeatable directive content with at least one bearer
+material entity: Particular physical plan document, if the bearer is modeled separately
+Review note: Retain the existing guarded content mapping. Carrying out the plan is a process, not the plan itself.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Plan ;
+    owl:annotatedTarget _:N9deacafc6f4147798ba40d4ca2e5f435 .
+
+[] a owl:Axiom ;
+    rdfs:comment """process: Actual editing or revision process
+generically dependent continuant: Repeatable revision-relationship statement
+Review note: The revised edition is distinct from both the process and the record linking it to the original.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Revision ;
+    owl:annotatedTarget _:N61613aae852f4574a47de0db4578137b .
+
+[] a owl:Axiom ;
+    rdfs:comment """generically dependent continuant: Expressed empty membership specification
+Review note: An empty collection cannot be a material aggregate of zero objects under the course BFO definition.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:EmptyCollection ;
+    owl:annotatedTarget obo:BFO_0000031 .
+
+[] a owl:Axiom ;
+    rdfs:comment """material entity: Embodied person, concrete group, or physical device
+generically dependent continuant: Repeatable software content in a data model that explicitly treats the code as agent
+process: Concrete running execution
+Review note: Material Entity or GDC is the requested two-way example; it omits execution. Code and execution must not be identified.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:Agent ;
+    owl:annotatedTarget _:Nd772f9ae78654a4f8052b181ce2c6ae9 .
+
+[] a owl:Axiom ;
+    rdfs:comment """process: Actual attribution or delegation act
+generically dependent continuant: Repeatable statement describing that influence
+Review note: Select the intended referent; a provenance node is not necessarily the act.""" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource prov:AgentInfluence ;
+    owl:annotatedTarget _:N1c8c1cde4a4c44eaaa1cc311e188c1e2 .
+
+_:N03a7ccc541b4473f948a437548397fbc rdf:first obo:BFO_0000040 ;
+    rdf:rest ( obo:BFO_0000031 obo:BFO_0000015 ) .
+
+_:N054398cf1718419b9abdb10444ea7c4c rdf:first obo:BFO_0000035 ;
+    rdf:rest ( obo:BFO_0000031 ) .
+
+_:N0acd292739e8483aa1a9afe8ef2e72f0 rdf:first obo:BFO_0000015 ;
+    rdf:rest ( obo:BFO_0000031 ) .
+
+_:N0e8edb81614b4920a5541b0f5ca80fba rdf:first obo:BFO_0000035 ;
+    rdf:rest ( obo:BFO_0000031 ) .
+
+_:N0eef1c1cb98240ca926bf8a3898ceb5d rdf:first obo:BFO_0000031 ;
+    rdf:rest () .
+
+_:N11bfdefb58954ccfa9145f1df98c46a5 rdf:first obo:BFO_0000203 ;
+    rdf:rest ( obo:BFO_0000031 ) .
+
+_:N12c823a853d94b848e4fe65f1d3077ba rdf:first obo:BFO_0000035 ;
+    rdf:rest ( obo:BFO_0000031 ) .
+
+_:N15137d990b8c4a6f99ea90b7dbcee67b rdf:first obo:BFO_0000015 ;
+    rdf:rest ( obo:BFO_0000031 ) .
+
+_:N15b29f90e7d04af7b5c27f81696841ab rdf:first obo:BFO_0000015 ;
+    rdf:rest _:N12c823a853d94b848e4fe65f1d3077ba .
+
+_:N26a70634bda8410aab96cba552c51d22 rdf:first obo:BFO_0000031 ;
+    rdf:rest ( obo:BFO_0000003 ) .
+
+_:N290c897b635b4daea693bced9784714f rdf:first obo:BFO_0000015 ;
+    rdf:rest ( obo:BFO_0000031 obo:BFO_0000023 ) .
+
+_:N33c9eb33cf444ba7ab55b3ce4be24d45 rdf:first obo:BFO_0000015 ;
+    rdf:rest ( obo:BFO_0000031 ) .
+
+_:N3e97a70849b544e792dae70ed2624be2 rdf:first obo:BFO_0000015 ;
+    rdf:rest ( obo:BFO_0000031 ) .
+
+_:N40be2c657c39490da724f0821e3f0bec rdf:first obo:BFO_0000031 ;
+    rdf:rest () .
+
+_:N4fe33d69e4cf4c73ad5af0bb5c20736d rdf:first obo:BFO_0000015 ;
+    rdf:rest ( obo:BFO_0000031 ) .
+
+_:N516a383f308942fda74f13d8c3448f4d rdf:first obo:BFO_0000031 ;
+    rdf:rest () .
+
+_:N532a0b72cb024062b863f6f4faf311f0 rdf:first obo:BFO_0000015 ;
+    rdf:rest ( obo:BFO_0000031 ) .
+
+_:N6126a37a34e74d0a8f57420a5d425fbc rdf:first obo:BFO_0000035 ;
+    rdf:rest ( obo:BFO_0000031 ) .
+
+_:N6559fca79ea74bf7827fc77d4a9524ac rdf:first obo:BFO_0000031 ;
+    rdf:rest () .
+
+_:N67839c3eaf9f47f59332753a4a94f343 rdf:first obo:BFO_0000015 ;
+    rdf:rest ( obo:BFO_0000035 obo:BFO_0000031 ) .
+
+_:N6b32a00022fc4b76b973d3fe1c272309 rdf:first obo:BFO_0000031 ;
+    rdf:rest ( obo:BFO_0000040 ) .
+
+_:N7621d772da1f45568e79dab6ecfb03ee rdf:first obo:BFO_0000006 ;
+    rdf:rest _:N0eef1c1cb98240ca926bf8a3898ceb5d .
+
+_:N79bae8e4c3a540b489a93678b2d4bd69 rdf:first obo:BFO_0000031 ;
+    rdf:rest () .
+
+_:N83b2940eceaf47b98d285752d5f84e81 rdf:first obo:BFO_0000015 ;
+    rdf:rest _:N40be2c657c39490da724f0821e3f0bec .
+
+_:N8c363c0bcad64eedbc4802b8054beca5 rdf:first obo:BFO_0000035 ;
+    rdf:rest ( obo:BFO_0000031 ) .
+
+_:N9097b887d2e14e26a467a9851167d079 rdf:first obo:BFO_0000015 ;
+    rdf:rest ( obo:BFO_0000035 obo:BFO_0000031 ) .
+
+_:N97ae15ae5b824e2cbf799391a0ba060d rdf:first obo:BFO_0000015 ;
+    rdf:rest ( obo:BFO_0000031 ) .
+
+_:N97f0f70e5ffe4b298f60abf843f59272 rdf:first obo:BFO_0000027 ;
+    rdf:rest ( obo:BFO_0000031 ) .
+
+_:N9dba0cfe6ec64afe971602a4dd1338c3 rdf:first obo:BFO_0000035 ;
+    rdf:rest ( obo:BFO_0000031 ) .
+
+_:Na7f1d9ad4f6e4e408ad847ccabc5e74a rdf:first obo:BFO_0000029 ;
+    rdf:rest _:N7621d772da1f45568e79dab6ecfb03ee .
+
+_:Naed7b47e520f4de1abb9a7915a07b267 rdf:first obo:BFO_0000027 ;
+    rdf:rest _:N516a383f308942fda74f13d8c3448f4d .
+
+_:Nb7122b96ec04431385810759750f6ad6 rdf:first obo:BFO_0000031 ;
+    rdf:rest ( obo:BFO_0000023 ) .
+
+_:Nb8f13191cce84b9d93c25d1945b42bdd rdf:first obo:BFO_0000023 ;
+    rdf:rest _:N6559fca79ea74bf7827fc77d4a9524ac .
+
+_:Nc1888d632c6a45409b5d35924c57204f rdf:first obo:BFO_0000031 ;
+    rdf:rest ( obo:BFO_0000040 ) .
+
+_:Nc841424311d14acca146d99dbbca6f78 rdf:first obo:BFO_0000035 ;
+    rdf:rest _:N11bfdefb58954ccfa9145f1df98c46a5 .
+
+_:Nda0cc672ef31433ba1df9e3475e255e8 rdf:first obo:BFO_0000015 ;
+    rdf:rest _:Nb7122b96ec04431385810759750f6ad6 .
+
+_:Ned738cbe997f4ec4ae5616d9a2eac1b3 rdf:first obo:BFO_0000040 ;
+    rdf:rest _:N26a70634bda8410aab96cba552c51d22 .
+
+_:Ned8a55f2d8d74173b57c99d02365a146 rdf:first obo:BFO_0000016 ;
+    rdf:rest _:N67839c3eaf9f47f59332753a4a94f343 .
+
+_:N00b122b901c14f578cc0ec178676ca9b a owl:Class ;
+    owl:unionOf _:Nda0cc672ef31433ba1df9e3475e255e8 .
+
+_:N1b3472c93d8449dfa12dc2c723d78668 a owl:Class ;
+    owl:unionOf _:N9097b887d2e14e26a467a9851167d079 .
+
+_:N1c8c1cde4a4c44eaaa1cc311e188c1e2 a owl:Class ;
+    owl:unionOf _:N532a0b72cb024062b863f6f4faf311f0 .
+
+_:N521f497e97db414194f2d5349d9be799 a owl:Class ;
+    owl:unionOf _:N33c9eb33cf444ba7ab55b3ce4be24d45 .
+
+_:N56426f91b8af4bc291e4eaf21c999daf a owl:Class ;
+    owl:unionOf _:N97ae15ae5b824e2cbf799391a0ba060d .
+
+_:N61613aae852f4574a47de0db4578137b a owl:Class ;
+    owl:unionOf _:N83b2940eceaf47b98d285752d5f84e81 .
+
+_:N6f524a9e95a44d219e43c6b68a86deeb a owl:Class ;
+    owl:unionOf _:N0e8edb81614b4920a5541b0f5ca80fba .
+
+_:N6fa89914a7fe450d8cbd8278a6f9a157 a owl:Class ;
+    owl:unionOf _:N4fe33d69e4cf4c73ad5af0bb5c20736d .
+
+_:N7a45265d08e6446ba4f396d79a79ae7e a owl:Class ;
+    owl:unionOf _:N3e97a70849b544e792dae70ed2624be2 .
+
+_:N7af50b8d4f0f49e39855bd5ffc4bfdc1 a owl:Class ;
+    owl:unionOf _:N15137d990b8c4a6f99ea90b7dbcee67b .
+
+_:N7ccc0a78828b43a9810292a743c94c3f a owl:Class ;
+    owl:unionOf _:N9dba0cfe6ec64afe971602a4dd1338c3 .
+
+_:N86bc3db6cbbd465f9682a476cc613207 a owl:Class ;
+    owl:unionOf _:N290c897b635b4daea693bced9784714f .
+
+_:N8fb0a6c40ac7418281494b88b7942a70 a owl:Class ;
+    owl:unionOf _:Nc841424311d14acca146d99dbbca6f78 .
+
+_:N90ea11e2a942489f8c640fd139a48204 a owl:Class ;
+    owl:unionOf _:N6126a37a34e74d0a8f57420a5d425fbc .
+
+_:N91a80ab646d64abbb3c05d0eefcee8ad a owl:Class ;
+    owl:unionOf _:N15b29f90e7d04af7b5c27f81696841ab .
+
+_:N9bd599b496de487cb53fc7a95e5528a1 a owl:Class ;
+    owl:unionOf _:Nb8f13191cce84b9d93c25d1945b42bdd .
+
+_:N9deacafc6f4147798ba40d4ca2e5f435 a owl:Class ;
+    owl:unionOf _:Nc1888d632c6a45409b5d35924c57204f .
+
+_:Na8f7c4bbb96b4b6683912f242c4cc333 a owl:Class ;
+    owl:unionOf _:N97f0f70e5ffe4b298f60abf843f59272 .
+
+_:Nb84fa87e09464b94af708e09c8e72b21 a owl:Class ;
+    owl:unionOf _:Ned738cbe997f4ec4ae5616d9a2eac1b3 .
+
+_:Nbec7d35509884269851f239eec0d5367 a owl:Class ;
+    owl:unionOf _:Ned8a55f2d8d74173b57c99d02365a146 .
+
+_:Nd772f9ae78654a4f8052b181ce2c6ae9 a owl:Class ;
+    owl:unionOf _:N03a7ccc541b4473f948a437548397fbc .
+
+_:Nd94a84f003054ca187f1fa818dd16357 a owl:Class ;
+    owl:unionOf _:N054398cf1718419b9abdb10444ea7c4c .
+
+_:Ndb2aa47a2dae4ff3bb9a97cd6856a71c a owl:Class ;
+    owl:unionOf _:N6b32a00022fc4b76b973d3fe1c272309 .
+
+_:Ne7be977f2b324bb1baeac8e1d3c4c4f3 a owl:Class ;
+    owl:unionOf _:Naed7b47e520f4de1abb9a7915a07b267 .
+
+_:Nf34f322f689f4c2491a6848892a9641c a owl:Class ;
+    owl:unionOf _:Na7f1d9ad4f6e4e408ad847ccabc5e74a .
+
+_:Nfbc43e87774d4564bd2c556c57d58ebf a owl:Class ;
+    owl:unionOf _:N8c363c0bcad64eedbc4802b8054beca5 .
+
+_:Nfbd1c6a47c9a4cfaa2a11d363504c3a0 a owl:Class ;
+    owl:unionOf _:N0acd292739e8483aa1a9afe8ef2e72f0 .
+

@@ -1,0 +1,63 @@
+@prefix bridge: <https://example.org/ontology-tradecraft/project6/mapping#> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+prov:Person rdfs:subClassOf obo:BFO_0000040 .
+
+bridge:refinedOntology a owl:Ontology ;
+    rdfs:comment "Step 7 refined PROV-O to BFO bridge. Use as the only bridge alongside the unchanged source ontologies; do not merge the experimental union bridge with it. Guards are local evidence tags, not inferred from a PROV class assertion." .
+
+bridge:ConcreteMaterialActivity a owl:Class ;
+    rdfs:comment "Independently documented concrete, temporally extended activity with a material participant. Assert only with evidence that the identifier denotes the activity, rather than its record." .
+
+bridge:ConcreteMaterialExecution a owl:Class ;
+    rdfs:comment "The node denotes an actual, temporally extended software execution with at least one material participant, not the code, host, service name or execution trace." .
+
+bridge:RepeatableDirectiveContent a owl:Class ;
+    rdfs:comment "Directive content that is expressed on at least one bearer and can be shared by more than one copy. The identifier denotes the content, not a particular carrier or an execution." .
+
+bridge:RepeatableProvenanceContent a owl:Class ;
+    rdfs:comment "The node denotes provenance information content that has at least one bearer and is copyable. It does not denote the repository, physical record, or activity that created it." .
+
+bridge:DocumentedProcessBoundary a owl:Class ;
+    rdfs:comment "Independently evidenced start, end, or transition boundary that is a temporal part of an identified process and has no proper temporal parts. The node denotes the boundary itself, not its timestamp, trigger, or record." .
+
+[] a owl:Class ;
+    rdfs:subClassOf obo:BFO_0000035 ;
+    owl:intersectionOf ( prov:End bridge:DocumentedProcessBoundary ) .
+
+[] a owl:Class ;
+    rdfs:subClassOf obo:BFO_0000035 ;
+    owl:intersectionOf ( prov:Invalidation bridge:DocumentedProcessBoundary ) .
+
+[] a owl:Class ;
+    rdfs:subClassOf obo:BFO_0000035 ;
+    owl:intersectionOf ( prov:Usage bridge:DocumentedProcessBoundary ) .
+
+[] a owl:Class ;
+    rdfs:subClassOf obo:BFO_0000035 ;
+    owl:intersectionOf ( prov:Generation bridge:DocumentedProcessBoundary ) .
+
+[] a owl:Class ;
+    rdfs:subClassOf obo:BFO_0000031 ;
+    owl:intersectionOf ( prov:Bundle bridge:RepeatableProvenanceContent ) .
+
+[] a owl:Class ;
+    rdfs:subClassOf obo:BFO_0000035 ;
+    owl:intersectionOf ( prov:Start bridge:DocumentedProcessBoundary ) .
+
+[] a owl:Class ;
+    rdfs:subClassOf obo:BFO_0000015 ;
+    owl:intersectionOf ( prov:SoftwareAgent bridge:ConcreteMaterialExecution ) .
+
+[] a owl:Class ;
+    rdfs:subClassOf obo:BFO_0000031 ;
+    owl:intersectionOf ( prov:Plan bridge:RepeatableDirectiveContent ) .
+
+[] a owl:Class ;
+    rdfs:subClassOf obo:BFO_0000015 ;
+    owl:intersectionOf ( prov:Activity bridge:ConcreteMaterialActivity ) .
+

@@ -1,0 +1,40 @@
+PREFIX qc: <https://example.org/ontology-tradecraft/project6/qc#>
+SELECT DISTINCT ?code ?source ?value WHERE {
+  { ?row a qc:Mapping ; qc:source ?source .
+    FILTER NOT EXISTS { ?source a qc:ProvClass }
+    BIND("unknown_source" AS ?code)
+  } UNION
+  { ?row a qc:Mapping ; qc:source ?source ; qc:target ?value .
+    FILTER NOT EXISTS { ?value a qc:BfoClass }
+    BIND("unknown_target" AS ?code)
+  } UNION
+  { ?row a qc:Mapping ; qc:source ?source ; qc:guard ?value .
+    FILTER NOT EXISTS { ?value a qc:LocalGuard }
+    BIND("unknown_guard" AS ?code)
+  } UNION
+  { ?row a qc:Mapping ; qc:source ?source ; qc:target ?value .
+    FILTER NOT EXISTS { ?policy a qc:ApprovedMapping ; qc:source ?source ; qc:target ?value }
+    BIND("unreviewed_pair" AS ?code)
+  } UNION
+  { ?policy a qc:ApprovedMapping ; qc:source ?source ; qc:target ?value .
+    FILTER NOT EXISTS { ?row a qc:Mapping ; qc:source ?source ; qc:target ?value }
+    BIND("missing_reviewed_pair" AS ?code)
+  } UNION
+  { ?policy a qc:ApprovedMapping ; qc:source ?source ; qc:target ?target ; qc:guard ?value .
+    ?row a qc:Mapping ; qc:source ?source ; qc:target ?target .
+    FILTER NOT EXISTS { ?row qc:guard ?value }
+    BIND("missing_required_guard" AS ?code)
+  } UNION
+  { ?policy a qc:ApprovedMapping ; qc:source ?source ; qc:target ?target .
+    ?row a qc:Mapping ; qc:source ?source ; qc:target ?target ; qc:guard ?value .
+    FILTER NOT EXISTS { ?policy qc:guard ?value }
+    BIND("unreviewed_guard" AS ?code)
+  } UNION
+  { ?row a qc:Mapping ; qc:source ?source ; qc:target ?value .
+    ?other a qc:Mapping ; qc:source ?source ; qc:target ?value .
+    FILTER(?row != ?other)
+    BIND("duplicate_pair" AS ?code)
+  }
+}
+ORDER BY ?code ?source ?value
+

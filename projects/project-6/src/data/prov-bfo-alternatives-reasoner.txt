@@ -1,0 +1,18 @@
+ROBOT version 1.9.11 / HermiT: experimental alternatives bridge
+Source: unmodified course BFO OWL + W3C PROV-O + experimental bridge and two synthetic witnesses.
+Reviewed three-axiom bridge is not merged. ELK not used: this bridge includes owl:unionOf.
+
+SHA256  src\bfo-core.ttl: 975dffaaf70cc6b77a65a2429f8ef6ce622c671eaff38d98dc3cb4e4ca836dee
+SHA256  src\prov-o.owl: 02a4d7409ee3e1f697a04e4980d8d208a847cc7fa5180ca0d187540abb66919f
+SHA256  src\data\prov-bfo-alternatives-bridge.ttl: 2af31902be535b579d8536238ae736f297eddce452f5781a12d55858d402455b
+
+Person sample -> Material Entity: new inferred type
+EmptyCollection sample -> Generically Dependent Continuant: new inferred type
+
+Result: PASS — consistent and coherent
+ROBOT exit code: 0
+
+ROBOT stdout and stderr:
+
+
+Scope: logical coherence is not evidence that the proposed unions cover every intended referent.

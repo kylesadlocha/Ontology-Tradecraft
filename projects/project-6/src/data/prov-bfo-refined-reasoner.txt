@@ -1,0 +1,40 @@
+ROBOT version 1.9.11 / HermiT
+Step 8: refined PROV-O to BFO OWL bridge
+Both runs use the original PROV-O and course BFO source files. Neither uses the experimental union bridge.
+ELK is not treated as an equivalent check for the full OWL source graphs.
+
+SHA256 src/bfo-core.ttl: 975dffaaf70cc6b77a65a2429f8ef6ce622c671eaff38d98dc3cb4e4ca836dee
+SHA256 src/prov-o.owl: 02a4d7409ee3e1f697a04e4980d8d208a847cc7fa5180ca0d187540abb66919f
+SHA256 src/data/prov-bfo-refined-bridge.ttl: b1248676191223459e524c26c3773ac1b66b6bf042aaf1bcf257d2d16458eb07
+
+Source-only control: consistent and coherent
+Positive classifications: 0/10
+
+Refined bridge: consistent and coherent
+Positive classifications: 10/10
+
+Cross-ontology classifications (inferred, not asserted):
+- Activity -> process: inferred
+- Bundle -> generically dependent continuant: inferred
+- End -> process boundary: inferred
+- Generation -> process boundary: inferred
+- Invalidation -> process boundary: inferred
+- Person -> material entity: inferred
+- Plan -> generically dependent continuant: inferred
+- SoftwareAgent -> process: inferred
+- Start -> process boundary: inferred
+- Usage -> process boundary: inferred
+Guard-omission checks: 9/9 explicit non-target witnesses jointly satisfiable.
+These witnesses do not assert the guards; consistency demonstrates that the target is not forced from the remaining facts.
+- Activity: source type and explicit complement of target remained consistent.
+- Bundle: source type and explicit complement of target remained consistent.
+- End: source type and explicit complement of target remained consistent.
+- Generation: source type and explicit complement of target remained consistent.
+- Invalidation: source type and explicit complement of target remained consistent.
+- Plan: source type and explicit complement of target remained consistent.
+- SoftwareAgent: source type and explicit complement of target remained consistent.
+- Start: source type and explicit complement of target remained consistent.
+- Usage: source type and explicit complement of target remained consistent.
+
+Result: PASS
+Logical validation does not prove that real-world evidence supports any individual guard assertion.
